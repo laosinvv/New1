@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Media Downloader - save supported public media links to your Google Drive.">
+  <title>MediaDrop — Downloader</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#"><span class="logo">↓</span><span>Media<span class="mint">Drop</span><small>VIDEO & IMAGE DOWNLOADER</small></span></a>
+    <span class="secure">● GOOGLE DRIVE STORAGE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ONE LINK. YOUR MEDIA.</div>
+      <h1>ดาวน์โหลดรูปภาพ<br><em>และวิดีโอ</em> ได้ง่าย ๆ</h1>
+      <p>วางลิงก์สื่อสาธารณะที่รองรับ ระบบจะตรวจสอบและบันทึกไฟล์ลง Google Drive ของคุณ</p>
+    </section>
+
+    <section class="panel">
+      <label for="mediaUrl">วางลิงก์ที่นี่</label>
+      <div class="urlbox">
+        <input id="mediaUrl" type="url" placeholder="https://example.com/photo.jpg" autocomplete="url">
+        <button id="pasteBtn" class="paste" type="button">วาง</button>
+      </div>
+      <div class="platforms"><span>YouTube*</span><span>Facebook*</span><span>TikTok*</span><span>Instagram*</span><span>X*</span><span>Direct URL</span></div>
+      <div class="controls">
+        <div><label for="mediaType">ประเภทไฟล์</label><select id="mediaType"><option value="auto">ตรวจจับอัตโนมัติ</option><option value="image">รูปภาพ</option><option value="video">วิดีโอ</option></select></div>
+        <div><label for="quality">คุณภาพ</label><select id="quality"><option value="best">ต้นฉบับ / ดีที่สุด</option><option value="1080">สูงสุด 1080p*</option><option value="720">สูงสุด 720p*</option><option value="480">สูงสุด 480p*</option></select></div>
+      </div>
+      <button id="checkBtn" class="primary" type="button">ตรวจสอบลิงก์ <span>→</span></button>
+      <div id="status" class="status" role="status">วางลิงก์เพื่อเริ่มต้น</div>
+      <div id="result" class="result hidden">
+        <div class="preview"><img id="thumb" alt="ตัวอย่างสื่อ" class="hidden"><div id="fileIcon">▣</div></div>
+        <div class="details"><strong id="mediaTitle">สื่อที่พบ</strong><span id="mediaMeta"></span><button id="saveBtn" class="download" type="button">บันทึกลง Google Drive ↓</button></div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <h2>วิธีใช้งาน</h2>
+      <div class="steps">
+        <div><b>01</b><strong>คัดลอกลิงก์</strong><p>ใช้ลิงก์สาธารณะที่คุณมีสิทธิ์ดาวน์โหลด</p></div>
+        <div><b>02</b><strong>วางลิงก์</strong><p>ตรวจสอบประเภทและข้อมูลสื่อ</p></div>
+        <div><b>03</b><strong>บันทึกไฟล์</strong><p>ระบบบันทึกไฟล์ลงโฟลเดอร์ Google Drive</p></div>
+      </div>
+      <p class="disclaimer">* แพลตฟอร์มโซเชียลจะใช้งานได้ต่อเมื่อเชื่อมต่อบริการภายนอกที่รองรับแพลตฟอร์มนั้นจริง ๆ เท่านั้น ระบบไม่ข้าม DRM, paywall, การตั้งค่าส่วนตัว หรือข้อจำกัดการเข้าถึง ใช้เฉพาะเนื้อหาที่คุณเป็นเจ้าของหรือได้รับอนุญาต</p>
+    </section>
+  </main>
+  <footer>© 2026 MediaDrop · Personal media utility</footer>
+  <script src="./app.js"></script>
+</body>
+</html>
